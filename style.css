@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    background-color: bisque;
+    font-family: Arial;
+}
+button {
+    font-family: inherit;
+    background: orangered;
+    color: white;
+    font-weight: bold;
+    border-radius: 7px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+header {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 4%;
+    background: rgb(224, 98, 30);
+}
+.brand {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.brand-logo {
+    font-size: 35px;
+    font-weight: bold;
+}
+.brand h1 {
+    color: rgb(75, 21, 1);
+    letter-spacing: 2px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.brand p {
+    color: antiquewhite;
+    font-size: 15px;
+    font-style: italic;
+}
+nav {
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: black;
+}
+#first {
+    text-align: center;
+    padding: 60px 15px;
+    background: rgba(246, 169, 133, 0.912);
+}
+#first h1 {
+    color: rgb(91, 79, 56);
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+#first p {
+    color: rgb(106, 98, 83);
+    font-size: 18px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    container-type: inline-size;
+}
+.card {
+    background-color:white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translate(-8px);
+}
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+footer {
+    background: #333;
+    color: white;
+    text-align: left;
+    padding: 20px;
+    margin-top: 30px
+}
